@@ -1,48 +1,51 @@
-# Auth Praktikum - Pertemuan 9
+# Auth Praktikum - Pertemuan 9 & Minggu 11
 
 ## Identitas
 Nama: Rizky Ramadhan
 Nim: 2410501112
-MataKuliah: Momile Lanjut
 Kelas: A
 
-## Deskripsi
-Aplikasi React Native dengan Expo yang mengimplementasikan 
-Authentication dan Authorization menggunakan Firebase.
+## Pertemuan 9 - Authentication & Authorization
 
-## Fitur Praktikum
+### Fitur
 - Register dengan email dan password
-- Email verification setelah register
+- Email verification
 - Login dengan email dan password
-- Protected routes (Auth Stack dan App Stack)
+- Protected routes
 - Password reset via email
 - Biometric login (expo-local-authentication)
 - Logout
 
-## Fitur Tugas Mandiri: Auto-logout 5 Menit Idle
+### Tugas Mandiri: Auto-logout 5 Menit Idle
+Aplikasi otomatis logout setelah user tidak aktif 5 menit
+menggunakan AppState dan setTimeout.
 
-### Cara Kerja
-Aplikasi akan otomatis logout jika pengguna tidak aktif 
-selama 5 menit menggunakan AppState dan setTimeout.
+---
 
-### Teknologi
-- AppState dari React Native untuk mendeteksi kondisi aplikasi
-- setTimeout untuk memulai hitungan mundur
-- Jika timer habis, user otomatis di-logout
+## Minggu 11 - Firebase Integration
 
-## Catatan Biometric
-Fitur biometric login sudah diimplementasikan menggunakan 
-expo-local-authentication. Namun terdapat keterbatasan pada 
-Expo Go sehingga prompt fingerprint tidak muncul saat testing. 
-Fitur ini akan berjalan sempurna pada build APK native.
+### Fitur
+- Real-time chat menggunakan Firestore onSnapshot
+- Upload foto profil dari galeri
+- Online status user real-time
+- Push notification saat pesan masuk
 
-## Teknologi yang Digunakan
+### Catatan
+Beberapa fitur seperti remote push notification dan 
+biometric login memerlukan development build APK 
+karena keterbatasan Expo Go SDK 53.
+
+---
+
+## Teknologi
 - React Native + Expo
 - Firebase Authentication
+- Firebase Firestore
 - React Navigation
+- expo-image-picker
+- expo-notifications
 - AsyncStorage
 - expo-local-authentication
-- expo-secure-store
 
 ## Cara Menjalankan
 1. Clone repository
